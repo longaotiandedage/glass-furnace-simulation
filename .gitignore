@@ -1,0 +1,20 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated output images
+furnace_enhanced_*.png
+furnace_*.png
+
+# Simulation logs
+*.log
+output.txt
+
+# IDE files
+.vscode/
+.idea/
+
+# OS junk
+Thumbs.db
+.DS_Store
